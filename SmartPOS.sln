@@ -1,0 +1,69 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.12.35527.113 d17.12
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{519EA57A-76B7-4AD5-9511-471F751B3B51}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "tests", "tests", "{9EC85AAD-B9E4-40A2-A32A-6D6F2FF776F1}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "docs", "docs", "{95A81FCB-60CD-4A6D-AE9A-610222F9BD80}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Database", "Database", "{9005E74D-CA81-4F9D-BC71-17E0CF9D7CD3}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "assets", "assets", "{880373A1-6DD6-45E2-8F83-A31BF66B07F5}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SmartPOS.UI", "src\SmartPOS.UI\SmartPOS.UI.csproj", "{44761FB3-49BC-4CA3-B569-BC0345F5CBED}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SmartPOS.Application", "src\SmartPOS.Application\SmartPOS.Application.csproj", "{BD19444B-569D-4DE1-8678-6A4CD14DC8A9}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SmartPOS.Domain", "src\SmartPOS.Domain\SmartPOS.Domain.csproj", "{24A0AE73-8624-4340-94B3-79344FE068CE}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SmartPOS.Infrastructure", "src\SmartPOS.Infrastructure\SmartPOS.Infrastructure.csproj", "{0881DB69-277B-4BF8-9266-D3A5E58C70BB}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SmartPOS.Shared", "src\SmartPOS.Shared\SmartPOS.Shared.csproj", "{248397F9-4DF4-4DF3-A9D3-F87289378CCA}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Solution Items", "Solution Items", "{0A6F843F-34DC-49B8-858C-04277812A49C}"
+	ProjectSection(SolutionItems) = preProject
+		.gitignore = .gitignore
+		README.md = README.md
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{44761FB3-49BC-4CA3-B569-BC0345F5CBED}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{44761FB3-49BC-4CA3-B569-BC0345F5CBED}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{44761FB3-49BC-4CA3-B569-BC0345F5CBED}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{44761FB3-49BC-4CA3-B569-BC0345F5CBED}.Release|Any CPU.Build.0 = Release|Any CPU
+		{BD19444B-569D-4DE1-8678-6A4CD14DC8A9}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BD19444B-569D-4DE1-8678-6A4CD14DC8A9}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BD19444B-569D-4DE1-8678-6A4CD14DC8A9}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BD19444B-569D-4DE1-8678-6A4CD14DC8A9}.Release|Any CPU.Build.0 = Release|Any CPU
+		{24A0AE73-8624-4340-94B3-79344FE068CE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{24A0AE73-8624-4340-94B3-79344FE068CE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{24A0AE73-8624-4340-94B3-79344FE068CE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{24A0AE73-8624-4340-94B3-79344FE068CE}.Release|Any CPU.Build.0 = Release|Any CPU
+		{0881DB69-277B-4BF8-9266-D3A5E58C70BB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0881DB69-277B-4BF8-9266-D3A5E58C70BB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0881DB69-277B-4BF8-9266-D3A5E58C70BB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0881DB69-277B-4BF8-9266-D3A5E58C70BB}.Release|Any CPU.Build.0 = Release|Any CPU
+		{248397F9-4DF4-4DF3-A9D3-F87289378CCA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{248397F9-4DF4-4DF3-A9D3-F87289378CCA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{248397F9-4DF4-4DF3-A9D3-F87289378CCA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{248397F9-4DF4-4DF3-A9D3-F87289378CCA}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{44761FB3-49BC-4CA3-B569-BC0345F5CBED} = {519EA57A-76B7-4AD5-9511-471F751B3B51}
+		{BD19444B-569D-4DE1-8678-6A4CD14DC8A9} = {519EA57A-76B7-4AD5-9511-471F751B3B51}
+		{24A0AE73-8624-4340-94B3-79344FE068CE} = {519EA57A-76B7-4AD5-9511-471F751B3B51}
+		{0881DB69-277B-4BF8-9266-D3A5E58C70BB} = {519EA57A-76B7-4AD5-9511-471F751B3B51}
+		{248397F9-4DF4-4DF3-A9D3-F87289378CCA} = {519EA57A-76B7-4AD5-9511-471F751B3B51}
+	EndGlobalSection
+EndGlobal
