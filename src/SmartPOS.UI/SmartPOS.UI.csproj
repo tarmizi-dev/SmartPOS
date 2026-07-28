@@ -9,6 +9,10 @@
   </PropertyGroup>
 
   <ItemGroup>
+    <None Remove="Views\Sales\Standard.jpeg" />
+  </ItemGroup>
+
+  <ItemGroup>
     <ProjectReference Include="..\SmartPOS.Application\SmartPOS.Application.csproj" />
     <ProjectReference Include="..\SmartPOS.Shared\SmartPOS.Shared.csproj" />
   </ItemGroup>
@@ -23,7 +27,19 @@
     <Folder Include="Converters\" />
     <Folder Include="ViewModels\" />
     <Folder Include="Services\" />
-    <Folder Include="Views\" />
+    <Folder Include="Views\Products\" />
+    <Folder Include="Views\Categories\" />
+    <Folder Include="Views\Inventory\" />
+    <Folder Include="Views\Customers\" />
+    <Folder Include="Views\Settings\" />
+    <Folder Include="Views\Shared\" />
+    <Folder Include="Views\Reports\" />
+    <Folder Include="Views\Dashboard\" />
+    <Folder Include="Views\Authentication\" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Resource Include="Views\Sales\Standard.jpeg" />
   </ItemGroup>
 
 </Project>

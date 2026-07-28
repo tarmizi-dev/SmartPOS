@@ -4,9 +4,90 @@
         xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
         xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
         xmlns:local="clr-namespace:SmartPOS.UI"
-        mc:Ignorable="d"
-        Title="MainWindow" Height="450" Width="800">
-    <Grid>
+        mc:Ignorable="d" WindowStyle="None" WindowStartupLocation="CenterScreen" ResizeMode="NoResize" WindowState="Normal"
+        Title="MainWindow" Height="1080" Width="1920">
+    <Grid Width="1920" Height="1080">
+        <Grid Width="1920" Height="1080">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="210"/>
+                <ColumnDefinition Width="1710"/>
+            </Grid.ColumnDefinitions>
+            <Grid.RowDefinitions>
+                <RowDefinition Height="1080"/>
+            </Grid.RowDefinitions>
 
+            <Grid Background="#DECFC2" Opacity="1" Height="1080" VerticalAlignment="Top">
+                <StackPanel Background="#36187C" Height="1080">
+                    <StackPanel x:Name="spSubGroupHeader" Height="130" VerticalAlignment="Top">
+                        <StackPanel Orientation="Horizontal" VerticalAlignment="Top" HorizontalAlignment="Center" Margin="0,10,0,10" Height="20">
+                            <TextBlock Text="9.41AM" Foreground="White" HorizontalAlignment="Right" Margin="0,0,0,0"/>
+                            <TextBlock Text="Thu 30 Apr" Foreground="White" Margin="40,0,20,0"/>
+                        </StackPanel>
+                        <Border Height="90" Background="Yellow" />
+                    </StackPanel>
+                    <StackPanel>
+                        <!--Temporary solution - Will provide userControl-->
+                        <!--HOME Button-->
+                        <Border Background="Pink" Height="120" BorderThickness="2" BorderBrush="White">
+                            <StackPanel>
+                                <Border Height="100" Width="100" Background="red" CornerRadius="15" HorizontalAlignment="Left" VerticalAlignment="Top" Margin="10,10,0,10">
+                                    <TextBlock Text="HOME" FontWeight="Bold" HorizontalAlignment="Center" VerticalAlignment="Bottom" Margin="0,0,0,5" Foreground="White"/>
+                                </Border>
+                            </StackPanel>
+                        </Border>
+                        <!--HOME Button-->
+                        <Border Background="Pink" Height="120" BorderThickness="2" BorderBrush="White">
+                            <StackPanel>
+                                <Border Height="100" Width="100" Background="red" CornerRadius="15" HorizontalAlignment="Left" VerticalAlignment="Top" Margin="10,10,0,10">
+                                    <TextBlock Text="HOME" HorizontalAlignment="Center" VerticalAlignment="Bottom" Margin="0,0,0,5" Foreground="White"/>
+                                </Border>
+                            </StackPanel>
+                        </Border>
+                        <!--HOME Button-->
+                        <Border Background="Pink" Height="120" BorderThickness="2" BorderBrush="White">
+                            <StackPanel>
+                                <Border Height="100" Width="100" Background="red" CornerRadius="15" HorizontalAlignment="Left" VerticalAlignment="Top" Margin="10,10,0,10">
+                                    <TextBlock Text="HOME" HorizontalAlignment="Center" VerticalAlignment="Bottom" Margin="0,0,0,5" Foreground="White"/>
+                                </Border>
+                            </StackPanel>
+                        </Border>
+                        <!--HOME Button-->
+                        <Border Background="Pink" Height="120" BorderThickness="2" BorderBrush="White">
+                            <StackPanel>
+                                <Border Height="100" Width="100" Background="red" CornerRadius="15" HorizontalAlignment="Left" VerticalAlignment="Top" Margin="10,10,0,10">
+                                    <TextBlock Text="HOME" HorizontalAlignment="Center" VerticalAlignment="Bottom" Margin="0,0,0,5" Foreground="White"/>
+                                </Border>
+                            </StackPanel>
+                        </Border>
+                        <!--HOME Button-->
+                        <Border Background="Pink" Height="120" BorderThickness="2" BorderBrush="White">
+                            <StackPanel>
+                                <Border Height="100" Width="100" Background="red" CornerRadius="15" HorizontalAlignment="Left" VerticalAlignment="Top" Margin="10,10,0,10">
+                                    <TextBlock Text="HOME" HorizontalAlignment="Center" VerticalAlignment="Bottom" Margin="0,0,0,5" Foreground="White"/>
+                                </Border>
+                            </StackPanel>
+                        </Border>
+                    </StackPanel>
+                </StackPanel>
+                <Grid x:Name="gdSubGroupFooter" VerticalAlignment="Bottom" Height="400" Margin="0,50,0,0">
+                    <StackPanel x:Name="spSubGroupFooter" Background="#327FFB" VerticalAlignment="Bottom" Height="300">
+                        <Border Height="100" Width="100" CornerRadius="50" Background="#838483" BorderBrush="#E2E2E2" BorderThickness="7" Margin="0,10,0,0"/>
+                        <TextBlock Text="Azamuddin" HorizontalAlignment="Center" Margin="0,10,0,0" FontWeight="Bold" Foreground="White"/>
+                        <TextBlock Text="Cashier" HorizontalAlignment="Center" Margin="0,3,0,0" FontWeight="Normal" Foreground="White"/>
+                        <Border Height="1" BorderThickness="0" Width="100" Background="White" Margin="0,15,0,20" Opacity="0.4"/>
+                        <Border Width="80" Height="55" BorderThickness="1" BorderBrush="White"/>
+                        <TextBlock Text="Logout" Foreground="White" FontWeight="Bold" HorizontalAlignment="Center" Margin="0,10,0,0"/>
+                    </StackPanel>
+                </Grid>
+            </Grid>
+            <Grid Grid.Column="1" Opacity="1">
+                <Frame x:Name="frameMain">
+                    <Frame.Background>
+                        <SolidColorBrush Color="#666666"/>
+                    </Frame.Background>
+                </Frame>
+            </Grid>
+        </Grid>
+        <Image Opacity="0" Width="1920" Height="1080" Source="/Views/Sales/Standard.jpeg"/>
     </Grid>
 </Window>

@@ -8,6 +8,7 @@ using System.Windows.Media;
 using System.Windows.Media.Imaging;
 using System.Windows.Navigation;
 using System.Windows.Shapes;
+using SmartPOS.UI.Views;
 
 namespace SmartPOS.UI
 {
@@ -19,6 +20,9 @@ namespace SmartPOS.UI
         public MainWindow()
         {
             InitializeComponent();
+
+            frameMain.NavigationUIVisibility = System.Windows.Navigation.NavigationUIVisibility.Hidden;
+            frameMain.Navigate(new SmartPOS.UI.Views.Sales.POSView());
         }
     }
 }
